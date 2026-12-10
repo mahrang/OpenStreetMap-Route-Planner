@@ -1,6 +1,6 @@
 # OpenStreetMap Route Planner
 
-A route planner that plots the shortest path between 2 points on a map using using real map data from the [OpenStreetMap](https://www.openstreetmap.org) project and A* search algorithm.
+A route planner that plots the shortest path between 2 points on a map using using real map data from [OpenStreetMap](https://www.openstreetmap.org) and A* search algorithm.
 
 A path rendered between two points on a map:
 <br>
