@@ -6,6 +6,10 @@ From points (20,10) -> (80,95), distance = 842.298 m:
 
 <img width="403" height="403" alt="(20,10) -  (80,95), d = 842 298 m" src="https://github.com/user-attachments/assets/bc5796b9-c245-4c3f-8bf7-1caca9a7e263" />
 
+From points (0,0) -> (100,100), distance = 1132.96 m:
+
+<img width="402" height="404" alt="(0,0) -  (100,100), d = 1132 96 m" src="https://github.com/user-attachments/assets/6ba61c4b-1a87-43bb-bb57-3d9a49b4eb7e" />
+
 
 ## Dependencies for Running Locally
 * cmake >= 3.11.3
