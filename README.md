@@ -1,7 +1,7 @@
 # OpenStreetMap Route Planner
 
-<img src="map.png" width="600" height="450" />
-\
+<img src="map.png" width="600" height="450" /><br>
+
 From points (20,10) -> (80,95), distance = 842.298 m:
 
 <img width="403" height="403" alt="(20,10) -  (80,95), d = 842 298 m" src="https://github.com/user-attachments/assets/bc5796b9-c245-4c3f-8bf7-1caca9a7e263" />
