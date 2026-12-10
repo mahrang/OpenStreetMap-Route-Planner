@@ -12,6 +12,12 @@ From points (20,10) -> (80,95), distance = 842.298 m:
 From points (0,0) -> (100,100), distance = 1132.96 m:
 <br>
 <img width="402" height="404" alt="(0,0) -  (100,100), d = 1132 96 m" src="https://github.com/user-attachments/assets/6ba61c4b-1a87-43bb-bb57-3d9a49b4eb7e" />
+<br>
+<br>
+<br>
+From points (5,50) -> (10,40), distance = 105.173 m:
+<br>
+<img width="402" height="403" alt="(5,50) -  (10,40), d = 105 173 m" src="https://github.com/user-attachments/assets/f32920c7-ea8f-46b0-a0d9-dc711e74bfbf" />
 
 
 ## Dependencies for Running Locally
