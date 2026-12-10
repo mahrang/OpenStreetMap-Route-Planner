@@ -1,5 +1,7 @@
 # OpenStreetMap Route Planner
 
+A route planner that plots the shortest path between 2 points on a map using A* search algorithm.
+
 <img src="map.png" width="600" height="450" />
 <br>
 <br>
